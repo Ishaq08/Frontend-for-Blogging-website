@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Manage Blog</h2>
+      <form id="blog-form" enctype="multipart/form-data">
+        <input type="hidden" id="blog-id">
+
+        <input type="text" id="title" placeholder="Enter title" required>
+        <textarea id="content" placeholder="Enter content" required></textarea>
+        <input type="file" id="image" accept="image/*">
+
+        <button type="submit" id="submit-btn">Create Blog</button>
+        <button type="button" id="reset-btn">Reset</button>
+      </form>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <h1>All Blogs</h1>
+
+      <div id="blog-list" class="blogs">
+        <!-- Example blog -->
+        <div class="blog-card">
+          <div class="blog-content">
+            <h2>Text with Right Image</h2>
+            <p>Your blog content goes here. This is a demo blog text that should stay on the left.</p>
+            <div class="actions">
+              <button class="edit-btn">Edit</button>
+              <button class="delete-btn">Delete</button>
+            </div>
+          </div>
+          <div class="blog-image">
+            <img src="https://via.placeholder.com/300x200" alt="Blog Image">
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
